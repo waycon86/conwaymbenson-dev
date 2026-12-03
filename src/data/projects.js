@@ -12,7 +12,7 @@ export const featuredProjects = [
   },
   {
     id: 'waycon-daily', title: 'Waycon Daily', category: 'AI & personal planning', status: 'Active development', visual: 'waycon',
-    image: { src: '/projects/waycon-daily.webp', alt: 'Official Waycon Daily blue and cyan logo with the tagline Plan. Focus. Achieve.', width: 1400, height: 467, kind: 'OFFICIAL BRANDING', caption: 'Waycon Daily — Plan. Focus. Achieve.', fit: 'logo-image' },
+    image: { src: '/projects/waycon-daily-current.png', alt: 'Current official Waycon Daily logo', width: 1426, height: 1103, kind: 'OFFICIAL BRANDING', caption: 'Waycon Daily — current brand identity.', fit: 'logo-image' },
     subtitle: 'Your day, goals, health, and finances in one place.',
     shortDescription: 'AI-assisted planning, health, finances, and calendar integration.',
     description: 'Waycon Daily is a personal productivity platform that brings daily responsibilities, long-term goals, school, health, and personal finances together. Its conversational planning assistant helps organize real commitments into actionable plans while keeping users in control of changes.',

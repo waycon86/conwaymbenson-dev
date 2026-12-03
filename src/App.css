@@ -231,3 +231,9 @@ h2 { margin: 0; font-size: clamp(32px, 3.4vw, 46px); font-weight: 400; line-heig
   .skill-grid { grid-template-columns: 1fr; }
   .contact-panel { padding: 23px; }
 }
+
+/* Waycon Daily current brand palette */
+.waycon-visual { background: #faf8f1; color: #203e2d; border-color: #d7d4c5; }
+.waycon-visual .visual-topline, .waycon-visual .project-image-caption { background: #faf8f1; color: #203e2d; border-color: #d7d4c5; }
+.waycon-visual .project-image-link, .waycon-visual .logo-image { background: #faf8f1; }
+.waycon-visual .project-image-link img { object-fit: contain; }
